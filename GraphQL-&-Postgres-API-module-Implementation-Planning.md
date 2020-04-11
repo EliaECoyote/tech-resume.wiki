@@ -1,0 +1,19 @@
+# Project planning
+
+## Frontend
+
+- use [Reason Apollo](https://github.com/apollographql/reason-apollo) to manage client-side graphql queries and data
+- interesting articles:
+  - [rasonml with graphql](https://medium.com/open-graphql/reasonml-with-graphql-the-future-of-type-safe-web-applications-65be2e8f34c8)
+- alternatives / considerations:
+  - [reasonql to manage graphql queries](https://github.com/sainthkh/reasonql)
+  - [reason apollo hooks](https://github.com/Astrocoders/reason-apollo-hooks)
+
+## Backend
+
+- use [apollo server express](https://github.com/rricard/bs-graphql-bindings/tree/master/packages/bs-apollo-server-express) to manage graphQL and graphiQL apis through express
+- use graphql-tools and bs-graphql-tools to correctly define and manage a graphql schema
+- use node-postgres and write your own bindings in order to interact with the postgres database
+- interesting articles:
+  - [spin up a reasonML node graphql server](https://blog.apollographql.com/exploring-reason-and-graphql-ff877df60d2a) ([repo](https://github.com/jbaxleyiii/authors-and-posts-reason))
+ - [thread for common postgres reasonML bindings](https://reasonml.chat/t/reason-and-databases/668/6?u=eliaecoyote)
