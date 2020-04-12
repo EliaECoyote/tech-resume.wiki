@@ -17,4 +17,5 @@
 - leverage reason native and ocaml ecosystem to integrate graphql and postgres
 - interesting articles:
   - ~~[spin up a reasonML node graphql server](https://blog.apollographql.com/exploring-reason-and-graphql-ff877df60d2a) ([repo](https://github.com/jbaxleyiii/authors-and-posts-reason))~~ (outdated!)
+  - [spin up a native reasonML graphql server](https://www.strv.com/blog/guide-native-reasonml)
  - [thread for common postgres reasonML bindings](https://reasonml.chat/t/reason-and-databases/668/6?u=eliaecoyote)
