@@ -15,7 +15,10 @@
 - ~~use graphql-tools and bs-graphql-tools to correctly define and manage a graphql schema~~
 - ~~use node-postgres and write your own bindings in order to interact with the postgres database~~
 - leverage reason native and ocaml ecosystem to integrate graphql and postgres
-- interesting articles:
+- use an ocaml postgres ORM for db management (such as [postgres-ocaml?](https://github.com/mmottl/postgresql-ocaml))
+- interesting articles / repos:
   - ~~[spin up a reasonML node graphql server](https://blog.apollographql.com/exploring-reason-and-graphql-ff877df60d2a) ([repo](https://github.com/jbaxleyiii/authors-and-posts-reason))~~ (outdated!)
   - [spin up a native reasonML graphql server](https://www.strv.com/blog/guide-native-reasonml)
+  - [simple sample of reason native graphql server](https://github.com/polacekpavel/graphql-reasonml-blog)
+  - [ocaml graphql server](https://github.com/andreas/ocaml-graphql-server)
  - [thread for common postgres reasonML bindings](https://reasonml.chat/t/reason-and-databases/668/6?u=eliaecoyote)
